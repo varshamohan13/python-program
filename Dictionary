@@ -1,0 +1,20 @@
+
+def create_dict():
+    d = {"Name": "Varsha", "Age": 19, "Course": "BSc CS"}
+    return d
+
+def display(d):
+    print("Dictionary:", d)
+
+def add_item(d):
+    d["College"] = "PSGRKCW"
+    print("After adding:", d)
+
+def delete_item(d):
+    del d["Age"]
+    print("After deleting:", d)
+
+d = create_dict()
+display(d)
+add_item(d)
+delete_item(d)
