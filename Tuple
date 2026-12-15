@@ -1,0 +1,22 @@
+
+def create_tuple():
+    t = (10, 20, 30, 40, 50)
+    return t
+
+def display(t):
+    print("Tuple:", t)
+
+def length(t):
+    print("Length:", len(t))
+
+def maximum(t):
+    print("Maximum:", max(t))
+
+def minimum(t):
+    print("Minimum:", min(t))
+
+t = create_tuple()
+display(t)
+length(t)
+maximum(t)
+minimum(t)
