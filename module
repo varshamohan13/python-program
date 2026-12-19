@@ -1,0 +1,56 @@
+def student_details():
+    name = input("Enter Student Name: ")
+    roll_no = input("Enter Roll Number: ")
+    department = input("Enter Department: ")
+
+    return name, roll_no, department
+def get_marks():
+    m1 = int(input("Enter Tamil Mark: "))
+    m2 = int(input("Enter English Mark: "))
+    m3 = int(input("Enter Python Mark: "))
+
+    total = m1 + m2 + m3
+    average = total / 3
+
+    return m1, m2, m3, total, average
+def calculate_grade(average):
+
+    if average >= 90:
+        return "A Grade"
+
+    elif average >= 75:
+        return "B Grade"
+
+    elif average >= 50:
+        return "C Grade"
+
+    else:
+        return "Fail"
+    
+
+
+
+name, roll_no, department = student_details()
+
+
+m1, m2, m3, total, average = get_marks()
+
+
+grade = calculate_grade(average)
+
+
+print("\n===== STUDENT MARKSHEET =====")
+
+print("Student Name:", name)
+print("Roll Number:", roll_no)
+print("Department:", department)
+
+print("\nTamil Mark:", m1)
+print("English Mark:", m2)
+print("Python Mark:", m3)
+
+print("Total Marks:", total)
+print("Average:", average)
+print("Grade:", grade)
+
+print("=============================")
